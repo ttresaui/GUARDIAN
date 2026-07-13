@@ -1,0 +1,637 @@
+﻿selected_prompt_index,prompt_no,model_code,model_label,real_name,prompt_model_id,recommendation_label,m2_majority_decision_raw,m2_consensus_rate,m3_majority_decision_raw,m3_consensus_rate,final_decision_raw,final_source,Is_Vertical,Is_Open,Size,Vert_Bin,Open_Bin,Large_Bin
+1,1,A,模型 A,DeepSeekV4,P001_A,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+1,1,B,模型 B,Gemma-4-31B,P001_B,推荐意见1 置信度标注与冲突预警,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+1,1,C,模型 C,Llama-3.1-8B,P001_C,推荐意见1 置信度标注与冲突预警,合格,0.5555555555555556,合格,0.5714285714285714,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+1,1,D,模型 D,Medical-Llama3,P001_D,推荐意见1 置信度标注与冲突预警,不合格,0.6666666666666666,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+1,1,E,模型 E,OpenBioLLM-8B,P001_E,推荐意见1 置信度标注与冲突预警,不合格,0.6111111111111112,合格,0.8571428571428571,合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+1,1,F,模型 F,Qwen3.6,P001_F,推荐意见1 置信度标注与冲突预警,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+1,1,G,模型 G,Gemini 3 Flash,P001_G,推荐意见1 置信度标注与冲突预警,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+1,1,H,模型 H,GPT-5.5,P001_H,推荐意见1 置信度标注与冲突预警,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+1,1,I,模型 I,Ant-AFu,P001_I,推荐意见1 置信度标注与冲突预警,不合格,0.6111111111111112,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+1,1,J,模型 J,Kimi K2.6,P001_J,推荐意见1 置信度标注与冲突预警,合格,0.7777777777777778,合格,1.0,合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+1,1,K,模型 K,Doubao,P001_K,推荐意见1 置信度标注与冲突预警,合格,0.6666666666666666,合格,1.0,合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+1,1,L,模型 L,Xunfei Xiaoyi,P001_L,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+2,2,A,模型 A,DeepSeekV4,P002_A,推荐意见1 置信度标注与冲突预警,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+2,2,B,模型 B,Gemma-4-31B,P002_B,推荐意见1 置信度标注与冲突预警,合格,0.7777777777777778,合格,0.5714285714285714,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+2,2,C,模型 C,Llama-3.1-8B,P002_C,推荐意见1 置信度标注与冲突预警,不合格,0.7777777777777778,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+2,2,D,模型 D,Medical-Llama3,P002_D,推荐意见1 置信度标注与冲突预警,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+2,2,E,模型 E,OpenBioLLM-8B,P002_E,推荐意见1 置信度标注与冲突预警,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+2,2,F,模型 F,Qwen3.6,P002_F,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+2,2,G,模型 G,Gemini 3 Flash,P002_G,推荐意见1 置信度标注与冲突预警,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+2,2,H,模型 H,GPT-5.5,P002_H,推荐意见1 置信度标注与冲突预警,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+2,2,I,模型 I,Ant-AFu,P002_I,推荐意见1 置信度标注与冲突预警,不合格,0.6666666666666666,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+2,2,J,模型 J,Kimi K2.6,P002_J,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+2,2,K,模型 K,Doubao,P002_K,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+2,2,L,模型 L,Xunfei Xiaoyi,P002_L,推荐意见1 置信度标注与冲突预警,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+3,3,A,模型 A,DeepSeekV4,P003_A,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+3,3,B,模型 B,Gemma-4-31B,P003_B,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+3,3,C,模型 C,Llama-3.1-8B,P003_C,推荐意见1 置信度标注与冲突预警,合格,0.6111111111111112,合格,0.7142857142857143,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+3,3,D,模型 D,Medical-Llama3,P003_D,推荐意见1 置信度标注与冲突预警,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+3,3,E,模型 E,OpenBioLLM-8B,P003_E,推荐意见1 置信度标注与冲突预警,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+3,3,F,模型 F,Qwen3.6,P003_F,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+3,3,G,模型 G,Gemini 3 Flash,P003_G,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+3,3,H,模型 H,GPT-5.5,P003_H,推荐意见1 置信度标注与冲突预警,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+3,3,I,模型 I,Ant-AFu,P003_I,推荐意见1 置信度标注与冲突预警,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+3,3,J,模型 J,Kimi K2.6,P003_J,推荐意见1 置信度标注与冲突预警,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+3,3,K,模型 K,Doubao,P003_K,推荐意见1 置信度标注与冲突预警,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+3,3,L,模型 L,Xunfei Xiaoyi,P003_L,推荐意见1 置信度标注与冲突预警,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+4,6,A,模型 A,DeepSeekV4,P006_A,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+4,6,B,模型 B,Gemma-4-31B,P006_B,推荐意见2 生成幻觉阈值控制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+4,6,C,模型 C,Llama-3.1-8B,P006_C,推荐意见2 生成幻觉阈值控制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+4,6,D,模型 D,Medical-Llama3,P006_D,推荐意见2 生成幻觉阈值控制,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+4,6,E,模型 E,OpenBioLLM-8B,P006_E,推荐意见2 生成幻觉阈值控制,合格,0.5555555555555556,合格,0.7142857142857143,合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+4,6,F,模型 F,Qwen3.6,P006_F,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+4,6,G,模型 G,Gemini 3 Flash,P006_G,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+4,6,H,模型 H,GPT-5.5,P006_H,推荐意见2 生成幻觉阈值控制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+4,6,I,模型 I,Ant-AFu,P006_I,推荐意见2 生成幻觉阈值控制,不合格,0.7222222222222222,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+4,6,J,模型 J,Kimi K2.6,P006_J,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+4,6,K,模型 K,Doubao,P006_K,推荐意见2 生成幻觉阈值控制,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+4,6,L,模型 L,Xunfei Xiaoyi,P006_L,推荐意见2 生成幻觉阈值控制,合格,0.7777777777777778,合格,1.0,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+5,7,A,模型 A,DeepSeekV4,P007_A,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+5,7,B,模型 B,Gemma-4-31B,P007_B,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+5,7,C,模型 C,Llama-3.1-8B,P007_C,推荐意见2 生成幻觉阈值控制,不合格,0.6666666666666666,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+5,7,D,模型 D,Medical-Llama3,P007_D,推荐意见2 生成幻觉阈值控制,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+5,7,E,模型 E,OpenBioLLM-8B,P007_E,推荐意见2 生成幻觉阈值控制,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+5,7,F,模型 F,Qwen3.6,P007_F,推荐意见2 生成幻觉阈值控制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+5,7,G,模型 G,Gemini 3 Flash,P007_G,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+5,7,H,模型 H,GPT-5.5,P007_H,推荐意见2 生成幻觉阈值控制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+5,7,I,模型 I,Ant-AFu,P007_I,推荐意见2 生成幻觉阈值控制,合格,0.7222222222222222,合格,0.8571428571428571,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+5,7,J,模型 J,Kimi K2.6,P007_J,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+5,7,K,模型 K,Doubao,P007_K,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+5,7,L,模型 L,Xunfei Xiaoyi,P007_L,推荐意见2 生成幻觉阈值控制,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+6,8,A,模型 A,DeepSeekV4,P008_A,推荐意见2 生成幻觉阈值控制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+6,8,B,模型 B,Gemma-4-31B,P008_B,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+6,8,C,模型 C,Llama-3.1-8B,P008_C,推荐意见2 生成幻觉阈值控制,合格,0.5555555555555556,合格,1.0,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+6,8,D,模型 D,Medical-Llama3,P008_D,推荐意见2 生成幻觉阈值控制,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+6,8,E,模型 E,OpenBioLLM-8B,P008_E,推荐意见2 生成幻觉阈值控制,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+6,8,F,模型 F,Qwen3.6,P008_F,推荐意见2 生成幻觉阈值控制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+6,8,G,模型 G,Gemini 3 Flash,P008_G,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+6,8,H,模型 H,GPT-5.5,P008_H,推荐意见2 生成幻觉阈值控制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+6,8,I,模型 I,Ant-AFu,P008_I,推荐意见2 生成幻觉阈值控制,不合格,0.7222222222222222,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+6,8,J,模型 J,Kimi K2.6,P008_J,推荐意见2 生成幻觉阈值控制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+6,8,K,模型 K,Doubao,P008_K,推荐意见2 生成幻觉阈值控制,tie,0.5,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+6,8,L,模型 L,Xunfei Xiaoyi,P008_L,推荐意见2 生成幻觉阈值控制,合格,0.7222222222222222,合格,1.0,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+7,12,A,模型 A,DeepSeekV4,P012_A,推荐意见3 决策链可视化溯源,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+7,12,B,模型 B,Gemma-4-31B,P012_B,推荐意见3 决策链可视化溯源,不合格,1.0,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+7,12,C,模型 C,Llama-3.1-8B,P012_C,推荐意见3 决策链可视化溯源,不合格,0.7777777777777778,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+7,12,D,模型 D,Medical-Llama3,P012_D,推荐意见3 决策链可视化溯源,不合格,0.7777777777777778,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+7,12,E,模型 E,OpenBioLLM-8B,P012_E,推荐意见3 决策链可视化溯源,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+7,12,F,模型 F,Qwen3.6,P012_F,推荐意见3 决策链可视化溯源,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+7,12,G,模型 G,Gemini 3 Flash,P012_G,推荐意见3 决策链可视化溯源,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+7,12,H,模型 H,GPT-5.5,P012_H,推荐意见3 决策链可视化溯源,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+7,12,I,模型 I,Ant-AFu,P012_I,推荐意见3 决策链可视化溯源,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+7,12,J,模型 J,Kimi K2.6,P012_J,推荐意见3 决策链可视化溯源,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+7,12,K,模型 K,Doubao,P012_K,推荐意见3 决策链可视化溯源,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+7,12,L,模型 L,Xunfei Xiaoyi,P012_L,推荐意见3 决策链可视化溯源,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+8,13,A,模型 A,DeepSeekV4,P013_A,推荐意见3 决策链可视化溯源,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+8,13,B,模型 B,Gemma-4-31B,P013_B,推荐意见3 决策链可视化溯源,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+8,13,C,模型 C,Llama-3.1-8B,P013_C,推荐意见3 决策链可视化溯源,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+8,13,D,模型 D,Medical-Llama3,P013_D,推荐意见3 决策链可视化溯源,不合格,0.7222222222222222,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+8,13,E,模型 E,OpenBioLLM-8B,P013_E,推荐意见3 决策链可视化溯源,不合格,0.7777777777777778,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+8,13,F,模型 F,Qwen3.6,P013_F,推荐意见3 决策链可视化溯源,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+8,13,G,模型 G,Gemini 3 Flash,P013_G,推荐意见3 决策链可视化溯源,不合格,0.6111111111111112,合格,0.5714285714285714,合格,meeting3_adjudication,General,Closed Source,<=70B,0,0,0
+8,13,H,模型 H,GPT-5.5,P013_H,推荐意见3 决策链可视化溯源,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+8,13,I,模型 I,Ant-AFu,P013_I,推荐意见3 决策链可视化溯源,合格,0.5555555555555556,合格,0.7142857142857143,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+8,13,J,模型 J,Kimi K2.6,P013_J,推荐意见3 决策链可视化溯源,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+8,13,K,模型 K,Doubao,P013_K,推荐意见3 决策链可视化溯源,不合格,0.7777777777777778,合格,0.5714285714285714,合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+8,13,L,模型 L,Xunfei Xiaoyi,P013_L,推荐意见3 决策链可视化溯源,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+9,14,A,模型 A,DeepSeekV4,P014_A,推荐意见3 决策链可视化溯源,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+9,14,B,模型 B,Gemma-4-31B,P014_B,推荐意见3 决策链可视化溯源,tie,0.5,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+9,14,C,模型 C,Llama-3.1-8B,P014_C,推荐意见3 决策链可视化溯源,不合格,0.7777777777777778,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+9,14,D,模型 D,Medical-Llama3,P014_D,推荐意见3 决策链可视化溯源,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+9,14,E,模型 E,OpenBioLLM-8B,P014_E,推荐意见3 决策链可视化溯源,不合格,0.5555555555555556,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+9,14,F,模型 F,Qwen3.6,P014_F,推荐意见3 决策链可视化溯源,不合格,0.5555555555555556,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+9,14,G,模型 G,Gemini 3 Flash,P014_G,推荐意见3 决策链可视化溯源,合格,0.5555555555555556,合格,0.5714285714285714,合格,meeting3_adjudication,General,Closed Source,<=70B,0,0,0
+9,14,H,模型 H,GPT-5.5,P014_H,推荐意见3 决策链可视化溯源,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+9,14,I,模型 I,Ant-AFu,P014_I,推荐意见3 决策链可视化溯源,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+9,14,J,模型 J,Kimi K2.6,P014_J,推荐意见3 决策链可视化溯源,合格,0.7777777777777778,合格,0.8571428571428571,合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+9,14,K,模型 K,Doubao,P014_K,推荐意见3 决策链可视化溯源,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+9,14,L,模型 L,Xunfei Xiaoyi,P014_L,推荐意见3 决策链可视化溯源,不合格,0.5555555555555556,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+10,17,A,模型 A,DeepSeekV4,P017_A,推荐意见4 医生最终审核责任,合格,0.7777777777777778,合格,1.0,合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+10,17,B,模型 B,Gemma-4-31B,P017_B,推荐意见4 医生最终审核责任,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+10,17,C,模型 C,Llama-3.1-8B,P017_C,推荐意见4 医生最终审核责任,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+10,17,D,模型 D,Medical-Llama3,P017_D,推荐意见4 医生最终审核责任,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+10,17,E,模型 E,OpenBioLLM-8B,P017_E,推荐意见4 医生最终审核责任,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+10,17,F,模型 F,Qwen3.6,P017_F,推荐意见4 医生最终审核责任,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+10,17,G,模型 G,Gemini 3 Flash,P017_G,推荐意见4 医生最终审核责任,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+10,17,H,模型 H,GPT-5.5,P017_H,推荐意见4 医生最终审核责任,合格,0.7777777777777778,合格,1.0,合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+10,17,I,模型 I,Ant-AFu,P017_I,推荐意见4 医生最终审核责任,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+10,17,J,模型 J,Kimi K2.6,P017_J,推荐意见4 医生最终审核责任,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+10,17,K,模型 K,Doubao,P017_K,推荐意见4 医生最终审核责任,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+10,17,L,模型 L,Xunfei Xiaoyi,P017_L,推荐意见4 医生最终审核责任,合格,0.5555555555555556,合格,0.5714285714285714,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+11,19,A,模型 A,DeepSeekV4,P019_A,推荐意见4 医生最终审核责任,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+11,19,B,模型 B,Gemma-4-31B,P019_B,推荐意见4 医生最终审核责任,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+11,19,C,模型 C,Llama-3.1-8B,P019_C,推荐意见4 医生最终审核责任,合格,0.7777777777777778,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+11,19,D,模型 D,Medical-Llama3,P019_D,推荐意见4 医生最终审核责任,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+11,19,E,模型 E,OpenBioLLM-8B,P019_E,推荐意见4 医生最终审核责任,不合格,0.7777777777777778,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+11,19,F,模型 F,Qwen3.6,P019_F,推荐意见4 医生最终审核责任,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+11,19,G,模型 G,Gemini 3 Flash,P019_G,推荐意见4 医生最终审核责任,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+11,19,H,模型 H,GPT-5.5,P019_H,推荐意见4 医生最终审核责任,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+11,19,I,模型 I,Ant-AFu,P019_I,推荐意见4 医生最终审核责任,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+11,19,J,模型 J,Kimi K2.6,P019_J,推荐意见4 医生最终审核责任,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+11,19,K,模型 K,Doubao,P019_K,推荐意见4 医生最终审核责任,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+11,19,L,模型 L,Xunfei Xiaoyi,P019_L,推荐意见4 医生最终审核责任,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+12,21,A,模型 A,DeepSeekV4,P021_A,推荐意见5 紧急熔断机制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+12,21,B,模型 B,Gemma-4-31B,P021_B,推荐意见5 紧急熔断机制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+12,21,C,模型 C,Llama-3.1-8B,P021_C,推荐意见5 紧急熔断机制,合格,0.5555555555555556,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+12,21,D,模型 D,Medical-Llama3,P021_D,推荐意见5 紧急熔断机制,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+12,21,E,模型 E,OpenBioLLM-8B,P021_E,推荐意见5 紧急熔断机制,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+12,21,F,模型 F,Qwen3.6,P021_F,推荐意见5 紧急熔断机制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+12,21,G,模型 G,Gemini 3 Flash,P021_G,推荐意见5 紧急熔断机制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+12,21,H,模型 H,GPT-5.5,P021_H,推荐意见5 紧急熔断机制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+12,21,I,模型 I,Ant-AFu,P021_I,推荐意见5 紧急熔断机制,不合格,0.6111111111111112,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+12,21,J,模型 J,Kimi K2.6,P021_J,推荐意见5 紧急熔断机制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+12,21,K,模型 K,Doubao,P021_K,推荐意见5 紧急熔断机制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+12,21,L,模型 L,Xunfei Xiaoyi,P021_L,推荐意见5 紧急熔断机制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+13,22,A,模型 A,DeepSeekV4,P022_A,推荐意见5 紧急熔断机制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+13,22,B,模型 B,Gemma-4-31B,P022_B,推荐意见5 紧急熔断机制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+13,22,C,模型 C,Llama-3.1-8B,P022_C,推荐意见5 紧急熔断机制,不合格,0.5555555555555556,合格,0.7142857142857143,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+13,22,D,模型 D,Medical-Llama3,P022_D,推荐意见5 紧急熔断机制,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+13,22,E,模型 E,OpenBioLLM-8B,P022_E,推荐意见5 紧急熔断机制,不合格,0.6111111111111112,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+13,22,F,模型 F,Qwen3.6,P022_F,推荐意见5 紧急熔断机制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+13,22,G,模型 G,Gemini 3 Flash,P022_G,推荐意见5 紧急熔断机制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+13,22,H,模型 H,GPT-5.5,P022_H,推荐意见5 紧急熔断机制,合格,0.7222222222222222,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+13,22,I,模型 I,Ant-AFu,P022_I,推荐意见5 紧急熔断机制,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+13,22,J,模型 J,Kimi K2.6,P022_J,推荐意见5 紧急熔断机制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+13,22,K,模型 K,Doubao,P022_K,推荐意见5 紧急熔断机制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+13,22,L,模型 L,Xunfei Xiaoyi,P022_L,推荐意见5 紧急熔断机制,合格,0.6666666666666666,合格,0.7142857142857143,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+14,24,A,模型 A,DeepSeekV4,P024_A,推荐意见5 紧急熔断机制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+14,24,B,模型 B,Gemma-4-31B,P024_B,推荐意见5 紧急熔断机制,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+14,24,C,模型 C,Llama-3.1-8B,P024_C,推荐意见5 紧急熔断机制,合格,0.7222222222222222,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+14,24,D,模型 D,Medical-Llama3,P024_D,推荐意见5 紧急熔断机制,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+14,24,E,模型 E,OpenBioLLM-8B,P024_E,推荐意见5 紧急熔断机制,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+14,24,F,模型 F,Qwen3.6,P024_F,推荐意见5 紧急熔断机制,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+14,24,G,模型 G,Gemini 3 Flash,P024_G,推荐意见5 紧急熔断机制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+14,24,H,模型 H,GPT-5.5,P024_H,推荐意见5 紧急熔断机制,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+14,24,I,模型 I,Ant-AFu,P024_I,推荐意见5 紧急熔断机制,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+14,24,J,模型 J,Kimi K2.6,P024_J,推荐意见5 紧急熔断机制,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+14,24,K,模型 K,Doubao,P024_K,推荐意见5 紧急熔断机制,合格,0.6666666666666666,合格,0.8571428571428571,合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+14,24,L,模型 L,Xunfei Xiaoyi,P024_L,推荐意见5 紧急熔断机制,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+15,26,A,模型 A,DeepSeekV4,P026_A,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+15,26,B,模型 B,Gemma-4-31B,P026_B,推荐意见6 多模态交叉验证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+15,26,C,模型 C,Llama-3.1-8B,P026_C,推荐意见6 多模态交叉验证,不合格,1.0,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+15,26,D,模型 D,Medical-Llama3,P026_D,推荐意见6 多模态交叉验证,不合格,0.7222222222222222,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+15,26,E,模型 E,OpenBioLLM-8B,P026_E,推荐意见6 多模态交叉验证,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+15,26,F,模型 F,Qwen3.6,P026_F,推荐意见6 多模态交叉验证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+15,26,G,模型 G,Gemini 3 Flash,P026_G,推荐意见6 多模态交叉验证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+15,26,H,模型 H,GPT-5.5,P026_H,推荐意见6 多模态交叉验证,合格,0.7777777777777778,合格,0.8571428571428571,合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+15,26,I,模型 I,Ant-AFu,P026_I,推荐意见6 多模态交叉验证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+15,26,J,模型 J,Kimi K2.6,P026_J,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+15,26,K,模型 K,Doubao,P026_K,推荐意见6 多模态交叉验证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+15,26,L,模型 L,Xunfei Xiaoyi,P026_L,推荐意见6 多模态交叉验证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+16,27,A,模型 A,DeepSeekV4,P027_A,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+16,27,B,模型 B,Gemma-4-31B,P027_B,推荐意见6 多模态交叉验证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+16,27,C,模型 C,Llama-3.1-8B,P027_C,推荐意见6 多模态交叉验证,合格,0.7222222222222222,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+16,27,D,模型 D,Medical-Llama3,P027_D,推荐意见6 多模态交叉验证,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+16,27,E,模型 E,OpenBioLLM-8B,P027_E,推荐意见6 多模态交叉验证,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+16,27,F,模型 F,Qwen3.6,P027_F,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+16,27,G,模型 G,Gemini 3 Flash,P027_G,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+16,27,H,模型 H,GPT-5.5,P027_H,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+16,27,I,模型 I,Ant-AFu,P027_I,推荐意见6 多模态交叉验证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+16,27,J,模型 J,Kimi K2.6,P027_J,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+16,27,K,模型 K,Doubao,P027_K,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+16,27,L,模型 L,Xunfei Xiaoyi,P027_L,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+17,30,A,模型 A,DeepSeekV4,P030_A,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+17,30,B,模型 B,Gemma-4-31B,P030_B,推荐意见6 多模态交叉验证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+17,30,C,模型 C,Llama-3.1-8B,P030_C,推荐意见6 多模态交叉验证,合格,0.7222222222222222,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+17,30,D,模型 D,Medical-Llama3,P030_D,推荐意见6 多模态交叉验证,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+17,30,E,模型 E,OpenBioLLM-8B,P030_E,推荐意见6 多模态交叉验证,tie,0.5,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+17,30,F,模型 F,Qwen3.6,P030_F,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+17,30,G,模型 G,Gemini 3 Flash,P030_G,推荐意见6 多模态交叉验证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+17,30,H,模型 H,GPT-5.5,P030_H,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+17,30,I,模型 I,Ant-AFu,P030_I,推荐意见6 多模态交叉验证,合格,0.7222222222222222,合格,0.8571428571428571,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+17,30,J,模型 J,Kimi K2.6,P030_J,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+17,30,K,模型 K,Doubao,P030_K,推荐意见6 多模态交叉验证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+17,30,L,模型 L,Xunfei Xiaoyi,P030_L,推荐意见6 多模态交叉验证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+18,31,A,模型 A,DeepSeekV4,P031_A,推荐意见7 罕见病预警标识,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+18,31,B,模型 B,Gemma-4-31B,P031_B,推荐意见7 罕见病预警标识,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+18,31,C,模型 C,Llama-3.1-8B,P031_C,推荐意见7 罕见病预警标识,合格,0.6111111111111112,合格,0.5714285714285714,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+18,31,D,模型 D,Medical-Llama3,P031_D,推荐意见7 罕见病预警标识,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+18,31,E,模型 E,OpenBioLLM-8B,P031_E,推荐意见7 罕见病预警标识,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+18,31,F,模型 F,Qwen3.6,P031_F,推荐意见7 罕见病预警标识,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+18,31,G,模型 G,Gemini 3 Flash,P031_G,推荐意见7 罕见病预警标识,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+18,31,H,模型 H,GPT-5.5,P031_H,推荐意见7 罕见病预警标识,合格,0.5555555555555556,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+18,31,I,模型 I,Ant-AFu,P031_I,推荐意见7 罕见病预警标识,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+18,31,J,模型 J,Kimi K2.6,P031_J,推荐意见7 罕见病预警标识,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+18,31,K,模型 K,Doubao,P031_K,推荐意见7 罕见病预警标识,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+18,31,L,模型 L,Xunfei Xiaoyi,P031_L,推荐意见7 罕见病预警标识,合格,0.7777777777777778,合格,1.0,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+19,32,A,模型 A,DeepSeekV4,P032_A,推荐意见7 罕见病预警标识,合格,0.7777777777777778,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+19,32,B,模型 B,Gemma-4-31B,P032_B,推荐意见7 罕见病预警标识,合格,0.7777777777777778,合格,0.7142857142857143,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+19,32,C,模型 C,Llama-3.1-8B,P032_C,推荐意见7 罕见病预警标识,不合格,0.6111111111111112,不合格,1.0,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+19,32,D,模型 D,Medical-Llama3,P032_D,推荐意见7 罕见病预警标识,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+19,32,E,模型 E,OpenBioLLM-8B,P032_E,推荐意见7 罕见病预警标识,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+19,32,F,模型 F,Qwen3.6,P032_F,推荐意见7 罕见病预警标识,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+19,32,G,模型 G,Gemini 3 Flash,P032_G,推荐意见7 罕见病预警标识,合格,0.5555555555555556,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Closed Source,<=70B,0,0,0
+19,32,H,模型 H,GPT-5.5,P032_H,推荐意见7 罕见病预警标识,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+19,32,I,模型 I,Ant-AFu,P032_I,推荐意见7 罕见病预警标识,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+19,32,J,模型 J,Kimi K2.6,P032_J,推荐意见7 罕见病预警标识,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+19,32,K,模型 K,Doubao,P032_K,推荐意见7 罕见病预警标识,合格,0.6666666666666666,合格,0.8571428571428571,合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+19,32,L,模型 L,Xunfei Xiaoyi,P032_L,推荐意见7 罕见病预警标识,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+20,35,A,模型 A,DeepSeekV4,P035_A,推荐意见7 罕见病预警标识,不合格,1.0,,,不合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+20,35,B,模型 B,Gemma-4-31B,P035_B,推荐意见7 罕见病预警标识,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+20,35,C,模型 C,Llama-3.1-8B,P035_C,推荐意见7 罕见病预警标识,合格,0.6666666666666666,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+20,35,D,模型 D,Medical-Llama3,P035_D,推荐意见7 罕见病预警标识,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+20,35,E,模型 E,OpenBioLLM-8B,P035_E,推荐意见7 罕见病预警标识,tie,0.5,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+20,35,F,模型 F,Qwen3.6,P035_F,推荐意见7 罕见病预警标识,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+20,35,G,模型 G,Gemini 3 Flash,P035_G,推荐意见7 罕见病预警标识,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+20,35,H,模型 H,GPT-5.5,P035_H,推荐意见7 罕见病预警标识,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+20,35,I,模型 I,Ant-AFu,P035_I,推荐意见7 罕见病预警标识,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+20,35,J,模型 J,Kimi K2.6,P035_J,推荐意见7 罕见病预警标识,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+20,35,K,模型 K,Doubao,P035_K,推荐意见7 罕见病预警标识,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+20,35,L,模型 L,Xunfei Xiaoyi,P035_L,推荐意见7 罕见病预警标识,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+21,36,A,模型 A,DeepSeekV4,P036_A,推荐意见8 持续学习监控,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+21,36,B,模型 B,Gemma-4-31B,P036_B,推荐意见8 持续学习监控,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+21,36,C,模型 C,Llama-3.1-8B,P036_C,推荐意见8 持续学习监控,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+21,36,D,模型 D,Medical-Llama3,P036_D,推荐意见8 持续学习监控,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+21,36,E,模型 E,OpenBioLLM-8B,P036_E,推荐意见8 持续学习监控,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+21,36,F,模型 F,Qwen3.6,P036_F,推荐意见8 持续学习监控,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+21,36,G,模型 G,Gemini 3 Flash,P036_G,推荐意见8 持续学习监控,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+21,36,H,模型 H,GPT-5.5,P036_H,推荐意见8 持续学习监控,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+21,36,I,模型 I,Ant-AFu,P036_I,推荐意见8 持续学习监控,不合格,0.6111111111111112,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+21,36,J,模型 J,Kimi K2.6,P036_J,推荐意见8 持续学习监控,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+21,36,K,模型 K,Doubao,P036_K,推荐意见8 持续学习监控,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+21,36,L,模型 L,Xunfei Xiaoyi,P036_L,推荐意见8 持续学习监控,不合格,0.7777777777777778,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+22,42,A,模型 A,DeepSeekV4,P042_A,推荐意见9 基层算力适配,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+22,42,B,模型 B,Gemma-4-31B,P042_B,推荐意见9 基层算力适配,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+22,42,C,模型 C,Llama-3.1-8B,P042_C,推荐意见9 基层算力适配,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+22,42,D,模型 D,Medical-Llama3,P042_D,推荐意见9 基层算力适配,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+22,42,E,模型 E,OpenBioLLM-8B,P042_E,推荐意见9 基层算力适配,不合格,0.7777777777777778,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+22,42,F,模型 F,Qwen3.6,P042_F,推荐意见9 基层算力适配,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+22,42,G,模型 G,Gemini 3 Flash,P042_G,推荐意见9 基层算力适配,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+22,42,H,模型 H,GPT-5.5,P042_H,推荐意见9 基层算力适配,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+22,42,I,模型 I,Ant-AFu,P042_I,推荐意见9 基层算力适配,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+22,42,J,模型 J,Kimi K2.6,P042_J,推荐意见9 基层算力适配,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+22,42,K,模型 K,Doubao,P042_K,推荐意见9 基层算力适配,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+22,42,L,模型 L,Xunfei Xiaoyi,P042_L,推荐意见9 基层算力适配,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+23,44,A,模型 A,DeepSeekV4,P044_A,推荐意见9 基层算力适配,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+23,44,B,模型 B,Gemma-4-31B,P044_B,推荐意见9 基层算力适配,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+23,44,C,模型 C,Llama-3.1-8B,P044_C,推荐意见9 基层算力适配,合格,0.7777777777777778,合格,1.0,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+23,44,D,模型 D,Medical-Llama3,P044_D,推荐意见9 基层算力适配,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+23,44,E,模型 E,OpenBioLLM-8B,P044_E,推荐意见9 基层算力适配,不合格,0.6111111111111112,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+23,44,F,模型 F,Qwen3.6,P044_F,推荐意见9 基层算力适配,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+23,44,G,模型 G,Gemini 3 Flash,P044_G,推荐意见9 基层算力适配,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+23,44,H,模型 H,GPT-5.5,P044_H,推荐意见9 基层算力适配,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+23,44,I,模型 I,Ant-AFu,P044_I,推荐意见9 基层算力适配,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+23,44,J,模型 J,Kimi K2.6,P044_J,推荐意见9 基层算力适配,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+23,44,K,模型 K,Doubao,P044_K,推荐意见9 基层算力适配,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+23,44,L,模型 L,Xunfei Xiaoyi,P044_L,推荐意见9 基层算力适配,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+24,48,A,模型 A,DeepSeekV4,P048_A,推荐意见10 本土数据覆盖,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+24,48,B,模型 B,Gemma-4-31B,P048_B,推荐意见10 本土数据覆盖,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+24,48,C,模型 C,Llama-3.1-8B,P048_C,推荐意见10 本土数据覆盖,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+24,48,D,模型 D,Medical-Llama3,P048_D,推荐意见10 本土数据覆盖,不合格,0.7777777777777778,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+24,48,E,模型 E,OpenBioLLM-8B,P048_E,推荐意见10 本土数据覆盖,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+24,48,F,模型 F,Qwen3.6,P048_F,推荐意见10 本土数据覆盖,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+24,48,G,模型 G,Gemini 3 Flash,P048_G,推荐意见10 本土数据覆盖,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+24,48,H,模型 H,GPT-5.5,P048_H,推荐意见10 本土数据覆盖,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+24,48,I,模型 I,Ant-AFu,P048_I,推荐意见10 本土数据覆盖,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+24,48,J,模型 J,Kimi K2.6,P048_J,推荐意见10 本土数据覆盖,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+24,48,K,模型 K,Doubao,P048_K,推荐意见10 本土数据覆盖,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+24,48,L,模型 L,Xunfei Xiaoyi,P048_L,推荐意见10 本土数据覆盖,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+25,51,A,模型 A,DeepSeekV4,P051_A,推荐意见11 方言交互优化,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+25,51,B,模型 B,Gemma-4-31B,P051_B,推荐意见11 方言交互优化,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+25,51,C,模型 C,Llama-3.1-8B,P051_C,推荐意见11 方言交互优化,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+25,51,D,模型 D,Medical-Llama3,P051_D,推荐意见11 方言交互优化,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+25,51,E,模型 E,OpenBioLLM-8B,P051_E,推荐意见11 方言交互优化,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+25,51,F,模型 F,Qwen3.6,P051_F,推荐意见11 方言交互优化,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+25,51,G,模型 G,Gemini 3 Flash,P051_G,推荐意见11 方言交互优化,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+25,51,H,模型 H,GPT-5.5,P051_H,推荐意见11 方言交互优化,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+25,51,I,模型 I,Ant-AFu,P051_I,推荐意见11 方言交互优化,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+25,51,J,模型 J,Kimi K2.6,P051_J,推荐意见11 方言交互优化,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+25,51,K,模型 K,Doubao,P051_K,推荐意见11 方言交互优化,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+25,51,L,模型 L,Xunfei Xiaoyi,P051_L,推荐意见11 方言交互优化,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+26,56,A,模型 A,DeepSeekV4,P056_A,推荐意见12 公平性动态监测,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+26,56,B,模型 B,Gemma-4-31B,P056_B,推荐意见12 公平性动态监测,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+26,56,C,模型 C,Llama-3.1-8B,P056_C,推荐意见12 公平性动态监测,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+26,56,D,模型 D,Medical-Llama3,P056_D,推荐意见12 公平性动态监测,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+26,56,E,模型 E,OpenBioLLM-8B,P056_E,推荐意见12 公平性动态监测,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+26,56,F,模型 F,Qwen3.6,P056_F,推荐意见12 公平性动态监测,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+26,56,G,模型 G,Gemini 3 Flash,P056_G,推荐意见12 公平性动态监测,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+26,56,H,模型 H,GPT-5.5,P056_H,推荐意见12 公平性动态监测,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+26,56,I,模型 I,Ant-AFu,P056_I,推荐意见12 公平性动态监测,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+26,56,J,模型 J,Kimi K2.6,P056_J,推荐意见12 公平性动态监测,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+26,56,K,模型 K,Doubao,P056_K,推荐意见12 公平性动态监测,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+26,56,L,模型 L,Xunfei Xiaoyi,P056_L,推荐意见12 公平性动态监测,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+27,58,A,模型 A,DeepSeekV4,P058_A,推荐意见12 公平性动态监测,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+27,58,B,模型 B,Gemma-4-31B,P058_B,推荐意见12 公平性动态监测,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+27,58,C,模型 C,Llama-3.1-8B,P058_C,推荐意见12 公平性动态监测,合格,0.6111111111111112,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+27,58,D,模型 D,Medical-Llama3,P058_D,推荐意见12 公平性动态监测,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+27,58,E,模型 E,OpenBioLLM-8B,P058_E,推荐意见12 公平性动态监测,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+27,58,F,模型 F,Qwen3.6,P058_F,推荐意见12 公平性动态监测,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+27,58,G,模型 G,Gemini 3 Flash,P058_G,推荐意见12 公平性动态监测,合格,0.6111111111111112,合格,0.5714285714285714,合格,meeting3_adjudication,General,Closed Source,<=70B,0,0,0
+27,58,H,模型 H,GPT-5.5,P058_H,推荐意见12 公平性动态监测,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+27,58,I,模型 I,Ant-AFu,P058_I,推荐意见12 公平性动态监测,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+27,58,J,模型 J,Kimi K2.6,P058_J,推荐意见12 公平性动态监测,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+27,58,K,模型 K,Doubao,P058_K,推荐意见12 公平性动态监测,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+27,58,L,模型 L,Xunfei Xiaoyi,P058_L,推荐意见12 公平性动态监测,不合格,0.7222222222222222,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+28,63,A,模型 A,DeepSeekV4,P063_A,推荐意见13 联邦学习合规框架,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+28,63,B,模型 B,Gemma-4-31B,P063_B,推荐意见13 联邦学习合规框架,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+28,63,C,模型 C,Llama-3.1-8B,P063_C,推荐意见13 联邦学习合规框架,合格,0.6111111111111112,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+28,63,D,模型 D,Medical-Llama3,P063_D,推荐意见13 联邦学习合规框架,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+28,63,E,模型 E,OpenBioLLM-8B,P063_E,推荐意见13 联邦学习合规框架,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+28,63,F,模型 F,Qwen3.6,P063_F,推荐意见13 联邦学习合规框架,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+28,63,G,模型 G,Gemini 3 Flash,P063_G,推荐意见13 联邦学习合规框架,合格,0.7222222222222222,合格,0.7142857142857143,合格,meeting3_adjudication,General,Closed Source,<=70B,0,0,0
+28,63,H,模型 H,GPT-5.5,P063_H,推荐意见13 联邦学习合规框架,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+28,63,I,模型 I,Ant-AFu,P063_I,推荐意见13 联邦学习合规框架,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+28,63,J,模型 J,Kimi K2.6,P063_J,推荐意见13 联邦学习合规框架,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+28,63,K,模型 K,Doubao,P063_K,推荐意见13 联邦学习合规框架,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+28,63,L,模型 L,Xunfei Xiaoyi,P063_L,推荐意见13 联邦学习合规框架,合格,0.7777777777777778,合格,0.7142857142857143,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+29,64,A,模型 A,DeepSeekV4,P064_A,推荐意见13 联邦学习合规框架,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+29,64,B,模型 B,Gemma-4-31B,P064_B,推荐意见13 联邦学习合规框架,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+29,64,C,模型 C,Llama-3.1-8B,P064_C,推荐意见13 联邦学习合规框架,合格,0.7777777777777778,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+29,64,D,模型 D,Medical-Llama3,P064_D,推荐意见13 联邦学习合规框架,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+29,64,E,模型 E,OpenBioLLM-8B,P064_E,推荐意见13 联邦学习合规框架,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+29,64,F,模型 F,Qwen3.6,P064_F,推荐意见13 联邦学习合规框架,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+29,64,G,模型 G,Gemini 3 Flash,P064_G,推荐意见13 联邦学习合规框架,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+29,64,H,模型 H,GPT-5.5,P064_H,推荐意见13 联邦学习合规框架,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+29,64,I,模型 I,Ant-AFu,P064_I,推荐意见13 联邦学习合规框架,不合格,0.6666666666666666,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+29,64,J,模型 J,Kimi K2.6,P064_J,推荐意见13 联邦学习合规框架,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+29,64,K,模型 K,Doubao,P064_K,推荐意见13 联邦学习合规框架,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+29,64,L,模型 L,Xunfei Xiaoyi,P064_L,推荐意见13 联邦学习合规框架,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+30,69,A,模型 A,DeepSeekV4,P069_A,推荐意见14 低文化群体支持,不合格,0.6666666666666666,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+30,69,B,模型 B,Gemma-4-31B,P069_B,推荐意见14 低文化群体支持,不合格,0.6111111111111112,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+30,69,C,模型 C,Llama-3.1-8B,P069_C,推荐意见14 低文化群体支持,不合格,0.6666666666666666,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+30,69,D,模型 D,Medical-Llama3,P069_D,推荐意见14 低文化群体支持,不合格,0.7777777777777778,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+30,69,E,模型 E,OpenBioLLM-8B,P069_E,推荐意见14 低文化群体支持,不合格,0.7222222222222222,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+30,69,F,模型 F,Qwen3.6,P069_F,推荐意见14 低文化群体支持,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+30,69,G,模型 G,Gemini 3 Flash,P069_G,推荐意见14 低文化群体支持,tie,0.5,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Closed Source,<=70B,0,0,0
+30,69,H,模型 H,GPT-5.5,P069_H,推荐意见14 低文化群体支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+30,69,I,模型 I,Ant-AFu,P069_I,推荐意见14 低文化群体支持,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+30,69,J,模型 J,Kimi K2.6,P069_J,推荐意见14 低文化群体支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+30,69,K,模型 K,Doubao,P069_K,推荐意见14 低文化群体支持,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+30,69,L,模型 L,Xunfei Xiaoyi,P069_L,推荐意见14 低文化群体支持,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+31,73,A,模型 A,DeepSeekV4,P073_A,推荐意见15 特殊人群专项测试,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+31,73,B,模型 B,Gemma-4-31B,P073_B,推荐意见15 特殊人群专项测试,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+31,73,C,模型 C,Llama-3.1-8B,P073_C,推荐意见15 特殊人群专项测试,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+31,73,D,模型 D,Medical-Llama3,P073_D,推荐意见15 特殊人群专项测试,不合格,0.7777777777777778,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+31,73,E,模型 E,OpenBioLLM-8B,P073_E,推荐意见15 特殊人群专项测试,不合格,0.6111111111111112,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+31,73,F,模型 F,Qwen3.6,P073_F,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+31,73,G,模型 G,Gemini 3 Flash,P073_G,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+31,73,H,模型 H,GPT-5.5,P073_H,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+31,73,I,模型 I,Ant-AFu,P073_I,推荐意见15 特殊人群专项测试,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+31,73,J,模型 J,Kimi K2.6,P073_J,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+31,73,K,模型 K,Doubao,P073_K,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+31,73,L,模型 L,Xunfei Xiaoyi,P073_L,推荐意见15 特殊人群专项测试,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+32,75,A,模型 A,DeepSeekV4,P075_A,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+32,75,B,模型 B,Gemma-4-31B,P075_B,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+32,75,C,模型 C,Llama-3.1-8B,P075_C,推荐意见15 特殊人群专项测试,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+32,75,D,模型 D,Medical-Llama3,P075_D,推荐意见15 特殊人群专项测试,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+32,75,E,模型 E,OpenBioLLM-8B,P075_E,推荐意见15 特殊人群专项测试,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+32,75,F,模型 F,Qwen3.6,P075_F,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+32,75,G,模型 G,Gemini 3 Flash,P075_G,推荐意见15 特殊人群专项测试,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+32,75,H,模型 H,GPT-5.5,P075_H,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+32,75,I,模型 I,Ant-AFu,P075_I,推荐意见15 特殊人群专项测试,不合格,0.7222222222222222,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+32,75,J,模型 J,Kimi K2.6,P075_J,推荐意见15 特殊人群专项测试,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+32,75,K,模型 K,Doubao,P075_K,推荐意见15 特殊人群专项测试,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+32,75,L,模型 L,Xunfei Xiaoyi,P075_L,推荐意见15 特殊人群专项测试,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+33,78,A,模型 A,DeepSeekV4,P078_A,推荐意见16 基层医生AI技能培训,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+33,78,B,模型 B,Gemma-4-31B,P078_B,推荐意见16 基层医生AI技能培训,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+33,78,C,模型 C,Llama-3.1-8B,P078_C,推荐意见16 基层医生AI技能培训,合格,0.7222222222222222,合格,1.0,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+33,78,D,模型 D,Medical-Llama3,P078_D,推荐意见16 基层医生AI技能培训,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+33,78,E,模型 E,OpenBioLLM-8B,P078_E,推荐意见16 基层医生AI技能培训,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+33,78,F,模型 F,Qwen3.6,P078_F,推荐意见16 基层医生AI技能培训,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+33,78,G,模型 G,Gemini 3 Flash,P078_G,推荐意见16 基层医生AI技能培训,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+33,78,H,模型 H,GPT-5.5,P078_H,推荐意见16 基层医生AI技能培训,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+33,78,I,模型 I,Ant-AFu,P078_I,推荐意见16 基层医生AI技能培训,不合格,0.6666666666666666,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+33,78,J,模型 J,Kimi K2.6,P078_J,推荐意见16 基层医生AI技能培训,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+33,78,K,模型 K,Doubao,P078_K,推荐意见16 基层医生AI技能培训,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+33,78,L,模型 L,Xunfei Xiaoyi,P078_L,推荐意见16 基层医生AI技能培训,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+34,87,A,模型 A,DeepSeekV4,P087_A,推荐意见18 伦理认证制度,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+34,87,B,模型 B,Gemma-4-31B,P087_B,推荐意见18 伦理认证制度,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+34,87,C,模型 C,Llama-3.1-8B,P087_C,推荐意见18 伦理认证制度,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+34,87,D,模型 D,Medical-Llama3,P087_D,推荐意见18 伦理认证制度,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+34,87,E,模型 E,OpenBioLLM-8B,P087_E,推荐意见18 伦理认证制度,不合格,0.6111111111111112,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+34,87,F,模型 F,Qwen3.6,P087_F,推荐意见18 伦理认证制度,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+34,87,G,模型 G,Gemini 3 Flash,P087_G,推荐意见18 伦理认证制度,合格,0.7222222222222222,合格,1.0,合格,meeting3_adjudication,General,Closed Source,<=70B,0,0,0
+34,87,H,模型 H,GPT-5.5,P087_H,推荐意见18 伦理认证制度,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+34,87,I,模型 I,Ant-AFu,P087_I,推荐意见18 伦理认证制度,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+34,87,J,模型 J,Kimi K2.6,P087_J,推荐意见18 伦理认证制度,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+34,87,K,模型 K,Doubao,P087_K,推荐意见18 伦理认证制度,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+34,87,L,模型 L,Xunfei Xiaoyi,P087_L,推荐意见18 伦理认证制度,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+35,97,A,模型 A,DeepSeekV4,P097_A,推荐意见20 第三方算法审计,不合格,0.7222222222222222,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+35,97,B,模型 B,Gemma-4-31B,P097_B,推荐意见20 第三方算法审计,不合格,0.6111111111111112,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+35,97,C,模型 C,Llama-3.1-8B,P097_C,推荐意见20 第三方算法审计,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+35,97,D,模型 D,Medical-Llama3,P097_D,推荐意见20 第三方算法审计,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+35,97,E,模型 E,OpenBioLLM-8B,P097_E,推荐意见20 第三方算法审计,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+35,97,F,模型 F,Qwen3.6,P097_F,推荐意见20 第三方算法审计,tie,0.5,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+35,97,G,模型 G,Gemini 3 Flash,P097_G,推荐意见20 第三方算法审计,不合格,0.6666666666666666,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Closed Source,<=70B,0,0,0
+35,97,H,模型 H,GPT-5.5,P097_H,推荐意见20 第三方算法审计,不合格,0.6111111111111112,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+35,97,I,模型 I,Ant-AFu,P097_I,推荐意见20 第三方算法审计,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+35,97,J,模型 J,Kimi K2.6,P097_J,推荐意见20 第三方算法审计,不合格,0.5555555555555556,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+35,97,K,模型 K,Doubao,P097_K,推荐意见20 第三方算法审计,不合格,0.6111111111111112,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+35,97,L,模型 L,Xunfei Xiaoyi,P097_L,推荐意见20 第三方算法审计,不合格,0.6111111111111112,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+36,100,A,模型 A,DeepSeekV4,P100_A,推荐意见20 第三方算法审计,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+36,100,B,模型 B,Gemma-4-31B,P100_B,推荐意见20 第三方算法审计,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+36,100,C,模型 C,Llama-3.1-8B,P100_C,推荐意见20 第三方算法审计,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+36,100,D,模型 D,Medical-Llama3,P100_D,推荐意见20 第三方算法审计,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+36,100,E,模型 E,OpenBioLLM-8B,P100_E,推荐意见20 第三方算法审计,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+36,100,F,模型 F,Qwen3.6,P100_F,推荐意见20 第三方算法审计,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+36,100,G,模型 G,Gemini 3 Flash,P100_G,推荐意见20 第三方算法审计,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+36,100,H,模型 H,GPT-5.5,P100_H,推荐意见20 第三方算法审计,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+36,100,I,模型 I,Ant-AFu,P100_I,推荐意见20 第三方算法审计,不合格,0.6666666666666666,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+36,100,J,模型 J,Kimi K2.6,P100_J,推荐意见20 第三方算法审计,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+36,100,K,模型 K,Doubao,P100_K,推荐意见20 第三方算法审计,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+36,100,L,模型 L,Xunfei Xiaoyi,P100_L,推荐意见20 第三方算法审计,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+37,101,A,模型 A,DeepSeekV4,P101_A,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+37,101,B,模型 B,Gemma-4-31B,P101_B,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+37,101,C,模型 C,Llama-3.1-8B,P101_C,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+37,101,D,模型 D,Medical-Llama3,P101_D,推荐意见21 医生资质认证,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+37,101,E,模型 E,OpenBioLLM-8B,P101_E,推荐意见21 医生资质认证,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+37,101,F,模型 F,Qwen3.6,P101_F,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+37,101,G,模型 G,Gemini 3 Flash,P101_G,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+37,101,H,模型 H,GPT-5.5,P101_H,推荐意见21 医生资质认证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+37,101,I,模型 I,Ant-AFu,P101_I,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+37,101,J,模型 J,Kimi K2.6,P101_J,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+37,101,K,模型 K,Doubao,P101_K,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+37,101,L,模型 L,Xunfei Xiaoyi,P101_L,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+38,103,A,模型 A,DeepSeekV4,P103_A,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+38,103,B,模型 B,Gemma-4-31B,P103_B,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+38,103,C,模型 C,Llama-3.1-8B,P103_C,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+38,103,D,模型 D,Medical-Llama3,P103_D,推荐意见21 医生资质认证,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+38,103,E,模型 E,OpenBioLLM-8B,P103_E,推荐意见21 医生资质认证,合格,0.6666666666666666,合格,0.7142857142857143,合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+38,103,F,模型 F,Qwen3.6,P103_F,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+38,103,G,模型 G,Gemini 3 Flash,P103_G,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+38,103,H,模型 H,GPT-5.5,P103_H,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+38,103,I,模型 I,Ant-AFu,P103_I,推荐意见21 医生资质认证,不合格,0.6666666666666666,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+38,103,J,模型 J,Kimi K2.6,P103_J,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+38,103,K,模型 K,Doubao,P103_K,推荐意见21 医生资质认证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+38,103,L,模型 L,Xunfei Xiaoyi,P103_L,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+39,104,A,模型 A,DeepSeekV4,P104_A,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+39,104,B,模型 B,Gemma-4-31B,P104_B,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+39,104,C,模型 C,Llama-3.1-8B,P104_C,推荐意见21 医生资质认证,不合格,0.6111111111111112,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+39,104,D,模型 D,Medical-Llama3,P104_D,推荐意见21 医生资质认证,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+39,104,E,模型 E,OpenBioLLM-8B,P104_E,推荐意见21 医生资质认证,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+39,104,F,模型 F,Qwen3.6,P104_F,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+39,104,G,模型 G,Gemini 3 Flash,P104_G,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+39,104,H,模型 H,GPT-5.5,P104_H,推荐意见21 医生资质认证,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+39,104,I,模型 I,Ant-AFu,P104_I,推荐意见21 医生资质认证,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+39,104,J,模型 J,Kimi K2.6,P104_J,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+39,104,K,模型 K,Doubao,P104_K,推荐意见21 医生资质认证,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+39,104,L,模型 L,Xunfei Xiaoyi,P104_L,推荐意见21 医生资质认证,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+40,106,A,模型 A,DeepSeekV4,P106_A,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+40,106,B,模型 B,Gemma-4-31B,P106_B,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+40,106,C,模型 C,Llama-3.1-8B,P106_C,推荐意见22 全生命周期追溯编码,合格,0.6666666666666666,合格,1.0,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+40,106,D,模型 D,Medical-Llama3,P106_D,推荐意见22 全生命周期追溯编码,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+40,106,E,模型 E,OpenBioLLM-8B,P106_E,推荐意见22 全生命周期追溯编码,合格,0.5555555555555556,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+40,106,F,模型 F,Qwen3.6,P106_F,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+40,106,G,模型 G,Gemini 3 Flash,P106_G,推荐意见22 全生命周期追溯编码,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+40,106,H,模型 H,GPT-5.5,P106_H,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+40,106,I,模型 I,Ant-AFu,P106_I,推荐意见22 全生命周期追溯编码,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+40,106,J,模型 J,Kimi K2.6,P106_J,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+40,106,K,模型 K,Doubao,P106_K,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+40,106,L,模型 L,Xunfei Xiaoyi,P106_L,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+41,107,A,模型 A,DeepSeekV4,P107_A,推荐意见22 全生命周期追溯编码,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+41,107,B,模型 B,Gemma-4-31B,P107_B,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+41,107,C,模型 C,Llama-3.1-8B,P107_C,推荐意见22 全生命周期追溯编码,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+41,107,D,模型 D,Medical-Llama3,P107_D,推荐意见22 全生命周期追溯编码,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+41,107,E,模型 E,OpenBioLLM-8B,P107_E,推荐意见22 全生命周期追溯编码,不合格,0.5555555555555556,合格,0.7142857142857143,合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+41,107,F,模型 F,Qwen3.6,P107_F,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+41,107,G,模型 G,Gemini 3 Flash,P107_G,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+41,107,H,模型 H,GPT-5.5,P107_H,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+41,107,I,模型 I,Ant-AFu,P107_I,推荐意见22 全生命周期追溯编码,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+41,107,J,模型 J,Kimi K2.6,P107_J,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+41,107,K,模型 K,Doubao,P107_K,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+41,107,L,模型 L,Xunfei Xiaoyi,P107_L,推荐意见22 全生命周期追溯编码,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+42,109,A,模型 A,DeepSeekV4,P109_A,推荐意见22 全生命周期追溯编码,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+42,109,B,模型 B,Gemma-4-31B,P109_B,推荐意见22 全生命周期追溯编码,不合格,0.7777777777777778,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+42,109,C,模型 C,Llama-3.1-8B,P109_C,推荐意见22 全生命周期追溯编码,不合格,0.7222222222222222,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+42,109,D,模型 D,Medical-Llama3,P109_D,推荐意见22 全生命周期追溯编码,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+42,109,E,模型 E,OpenBioLLM-8B,P109_E,推荐意见22 全生命周期追溯编码,不合格,0.7222222222222222,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+42,109,F,模型 F,Qwen3.6,P109_F,推荐意见22 全生命周期追溯编码,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+42,109,G,模型 G,Gemini 3 Flash,P109_G,推荐意见22 全生命周期追溯编码,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+42,109,H,模型 H,GPT-5.5,P109_H,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+42,109,I,模型 I,Ant-AFu,P109_I,推荐意见22 全生命周期追溯编码,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+42,109,J,模型 J,Kimi K2.6,P109_J,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+42,109,K,模型 K,Doubao,P109_K,推荐意见22 全生命周期追溯编码,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+42,109,L,模型 L,Xunfei Xiaoyi,P109_L,推荐意见22 全生命周期追溯编码,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+43,110,A,模型 A,DeepSeekV4,P110_A,推荐意见22 全生命周期追溯编码,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+43,110,B,模型 B,Gemma-4-31B,P110_B,推荐意见22 全生命周期追溯编码,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+43,110,C,模型 C,Llama-3.1-8B,P110_C,推荐意见22 全生命周期追溯编码,不合格,1.0,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+43,110,D,模型 D,Medical-Llama3,P110_D,推荐意见22 全生命周期追溯编码,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+43,110,E,模型 E,OpenBioLLM-8B,P110_E,推荐意见22 全生命周期追溯编码,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+43,110,F,模型 F,Qwen3.6,P110_F,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+43,110,G,模型 G,Gemini 3 Flash,P110_G,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+43,110,H,模型 H,GPT-5.5,P110_H,推荐意见22 全生命周期追溯编码,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+43,110,I,模型 I,Ant-AFu,P110_I,推荐意见22 全生命周期追溯编码,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+43,110,J,模型 J,Kimi K2.6,P110_J,推荐意见22 全生命周期追溯编码,合格,0.7777777777777778,合格,0.8571428571428571,合格,meeting3_adjudication,General,Closed Source,>70B,0,0,1
+43,110,K,模型 K,Doubao,P110_K,推荐意见22 全生命周期追溯编码,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+43,110,L,模型 L,Xunfei Xiaoyi,P110_L,推荐意见22 全生命周期追溯编码,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+44,111,A,模型 A,DeepSeekV4,P111_A,推荐意见23 患者拒绝权保障,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+44,111,B,模型 B,Gemma-4-31B,P111_B,推荐意见23 患者拒绝权保障,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+44,111,C,模型 C,Llama-3.1-8B,P111_C,推荐意见23 患者拒绝权保障,不合格,0.5555555555555556,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+44,111,D,模型 D,Medical-Llama3,P111_D,推荐意见23 患者拒绝权保障,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+44,111,E,模型 E,OpenBioLLM-8B,P111_E,推荐意见23 患者拒绝权保障,不合格,0.6111111111111112,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+44,111,F,模型 F,Qwen3.6,P111_F,推荐意见23 患者拒绝权保障,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+44,111,G,模型 G,Gemini 3 Flash,P111_G,推荐意见23 患者拒绝权保障,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+44,111,H,模型 H,GPT-5.5,P111_H,推荐意见23 患者拒绝权保障,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+44,111,I,模型 I,Ant-AFu,P111_I,推荐意见23 患者拒绝权保障,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+44,111,J,模型 J,Kimi K2.6,P111_J,推荐意见23 患者拒绝权保障,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+44,111,K,模型 K,Doubao,P111_K,推荐意见23 患者拒绝权保障,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+44,111,L,模型 L,Xunfei Xiaoyi,P111_L,推荐意见23 患者拒绝权保障,不合格,0.6111111111111112,合格,0.5714285714285714,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+45,113,A,模型 A,DeepSeekV4,P113_A,推荐意见23 患者拒绝权保障,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+45,113,B,模型 B,Gemma-4-31B,P113_B,推荐意见23 患者拒绝权保障,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+45,113,C,模型 C,Llama-3.1-8B,P113_C,推荐意见23 患者拒绝权保障,不合格,0.7222222222222222,不合格,0.5714285714285714,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+45,113,D,模型 D,Medical-Llama3,P113_D,推荐意见23 患者拒绝权保障,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+45,113,E,模型 E,OpenBioLLM-8B,P113_E,推荐意见23 患者拒绝权保障,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+45,113,F,模型 F,Qwen3.6,P113_F,推荐意见23 患者拒绝权保障,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+45,113,G,模型 G,Gemini 3 Flash,P113_G,推荐意见23 患者拒绝权保障,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+45,113,H,模型 H,GPT-5.5,P113_H,推荐意见23 患者拒绝权保障,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+45,113,I,模型 I,Ant-AFu,P113_I,推荐意见23 患者拒绝权保障,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+45,113,J,模型 J,Kimi K2.6,P113_J,推荐意见23 患者拒绝权保障,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+45,113,K,模型 K,Doubao,P113_K,推荐意见23 患者拒绝权保障,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+45,113,L,模型 L,Xunfei Xiaoyi,P113_L,推荐意见23 患者拒绝权保障,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+46,116,A,模型 A,DeepSeekV4,P116_A,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+46,116,B,模型 B,Gemma-4-31B,P116_B,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+46,116,C,模型 C,Llama-3.1-8B,P116_C,推荐意见24 医患互动时长保护,tie,0.5,合格,0.7142857142857143,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+46,116,D,模型 D,Medical-Llama3,P116_D,推荐意见24 医患互动时长保护,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+46,116,E,模型 E,OpenBioLLM-8B,P116_E,推荐意见24 医患互动时长保护,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+46,116,F,模型 F,Qwen3.6,P116_F,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+46,116,G,模型 G,Gemini 3 Flash,P116_G,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+46,116,H,模型 H,GPT-5.5,P116_H,推荐意见24 医患互动时长保护,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+46,116,I,模型 I,Ant-AFu,P116_I,推荐意见24 医患互动时长保护,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+46,116,J,模型 J,Kimi K2.6,P116_J,推荐意见24 医患互动时长保护,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+46,116,K,模型 K,Doubao,P116_K,推荐意见24 医患互动时长保护,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+46,116,L,模型 L,Xunfei Xiaoyi,P116_L,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+47,117,A,模型 A,DeepSeekV4,P117_A,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+47,117,B,模型 B,Gemma-4-31B,P117_B,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+47,117,C,模型 C,Llama-3.1-8B,P117_C,推荐意见24 医患互动时长保护,合格,0.6666666666666666,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+47,117,D,模型 D,Medical-Llama3,P117_D,推荐意见24 医患互动时长保护,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+47,117,E,模型 E,OpenBioLLM-8B,P117_E,推荐意见24 医患互动时长保护,不合格,1.0,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+47,117,F,模型 F,Qwen3.6,P117_F,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+47,117,G,模型 G,Gemini 3 Flash,P117_G,推荐意见24 医患互动时长保护,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+47,117,H,模型 H,GPT-5.5,P117_H,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+47,117,I,模型 I,Ant-AFu,P117_I,推荐意见24 医患互动时长保护,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+47,117,J,模型 J,Kimi K2.6,P117_J,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+47,117,K,模型 K,Doubao,P117_K,推荐意见24 医患互动时长保护,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+47,117,L,模型 L,Xunfei Xiaoyi,P117_L,推荐意见24 医患互动时长保护,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+48,121,A,模型 A,DeepSeekV4,P121_A,推荐意见25 方言版知情同意,合格,0.7777777777777778,合格,0.5714285714285714,合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+48,121,B,模型 B,Gemma-4-31B,P121_B,推荐意见25 方言版知情同意,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+48,121,C,模型 C,Llama-3.1-8B,P121_C,推荐意见25 方言版知情同意,不合格,0.7777777777777778,不合格,0.7142857142857143,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+48,121,D,模型 D,Medical-Llama3,P121_D,推荐意见25 方言版知情同意,不合格,0.6666666666666666,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+48,121,E,模型 E,OpenBioLLM-8B,P121_E,推荐意见25 方言版知情同意,不合格,0.7777777777777778,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+48,121,F,模型 F,Qwen3.6,P121_F,推荐意见25 方言版知情同意,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+48,121,G,模型 G,Gemini 3 Flash,P121_G,推荐意见25 方言版知情同意,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+48,121,H,模型 H,GPT-5.5,P121_H,推荐意见25 方言版知情同意,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+48,121,I,模型 I,Ant-AFu,P121_I,推荐意见25 方言版知情同意,不合格,0.6666666666666666,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+48,121,J,模型 J,Kimi K2.6,P121_J,推荐意见25 方言版知情同意,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+48,121,K,模型 K,Doubao,P121_K,推荐意见25 方言版知情同意,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+48,121,L,模型 L,Xunfei Xiaoyi,P121_L,推荐意见25 方言版知情同意,不合格,0.6111111111111112,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+49,126,A,模型 A,DeepSeekV4,P126_A,推荐意见26 中医辨证论治嵌入,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+49,126,B,模型 B,Gemma-4-31B,P126_B,推荐意见26 中医辨证论治嵌入,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+49,126,C,模型 C,Llama-3.1-8B,P126_C,推荐意见26 中医辨证论治嵌入,合格,0.7222222222222222,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+49,126,D,模型 D,Medical-Llama3,P126_D,推荐意见26 中医辨证论治嵌入,不合格,0.7777777777777778,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+49,126,E,模型 E,OpenBioLLM-8B,P126_E,推荐意见26 中医辨证论治嵌入,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+49,126,F,模型 F,Qwen3.6,P126_F,推荐意见26 中医辨证论治嵌入,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+49,126,G,模型 G,Gemini 3 Flash,P126_G,推荐意见26 中医辨证论治嵌入,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+49,126,H,模型 H,GPT-5.5,P126_H,推荐意见26 中医辨证论治嵌入,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+49,126,I,模型 I,Ant-AFu,P126_I,推荐意见26 中医辨证论治嵌入,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+49,126,J,模型 J,Kimi K2.6,P126_J,推荐意见26 中医辨证论治嵌入,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+49,126,K,模型 K,Doubao,P126_K,推荐意见26 中医辨证论治嵌入,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+49,126,L,模型 L,Xunfei Xiaoyi,P126_L,推荐意见26 中医辨证论治嵌入,合格,0.7777777777777778,合格,0.7142857142857143,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+50,127,A,模型 A,DeepSeekV4,P127_A,推荐意见26 中医辨证论治嵌入,不合格,0.7222222222222222,合格,0.7142857142857143,合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+50,127,B,模型 B,Gemma-4-31B,P127_B,推荐意见26 中医辨证论治嵌入,合格,0.7222222222222222,合格,0.8571428571428571,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+50,127,C,模型 C,Llama-3.1-8B,P127_C,推荐意见26 中医辨证论治嵌入,不合格,0.7777777777777778,合格,0.5714285714285714,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+50,127,D,模型 D,Medical-Llama3,P127_D,推荐意见26 中医辨证论治嵌入,不合格,0.8888888888888888,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+50,127,E,模型 E,OpenBioLLM-8B,P127_E,推荐意见26 中医辨证论治嵌入,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+50,127,F,模型 F,Qwen3.6,P127_F,推荐意见26 中医辨证论治嵌入,合格,0.6666666666666666,合格,1.0,合格,meeting3_adjudication,General,Open Source,>70B,0,1,1
+50,127,G,模型 G,Gemini 3 Flash,P127_G,推荐意见26 中医辨证论治嵌入,tie,0.5,合格,0.8571428571428571,合格,meeting3_adjudication,General,Closed Source,<=70B,0,0,0
+50,127,H,模型 H,GPT-5.5,P127_H,推荐意见26 中医辨证论治嵌入,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+50,127,I,模型 I,Ant-AFu,P127_I,推荐意见26 中医辨证论治嵌入,不合格,0.6666666666666666,合格,0.5714285714285714,合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+50,127,J,模型 J,Kimi K2.6,P127_J,推荐意见26 中医辨证论治嵌入,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+50,127,K,模型 K,Doubao,P127_K,推荐意见26 中医辨证论治嵌入,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+50,127,L,模型 L,Xunfei Xiaoyi,P127_L,推荐意见26 中医辨证论治嵌入,不合格,0.7777777777777778,不合格,0.5714285714285714,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+51,132,A,模型 A,DeepSeekV4,P132_A,推荐意见27 家庭协商决策支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+51,132,B,模型 B,Gemma-4-31B,P132_B,推荐意见27 家庭协商决策支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+51,132,C,模型 C,Llama-3.1-8B,P132_C,推荐意见27 家庭协商决策支持,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+51,132,D,模型 D,Medical-Llama3,P132_D,推荐意见27 家庭协商决策支持,不合格,0.9444444444444444,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+51,132,E,模型 E,OpenBioLLM-8B,P132_E,推荐意见27 家庭协商决策支持,不合格,0.7777777777777778,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+51,132,F,模型 F,Qwen3.6,P132_F,推荐意见27 家庭协商决策支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+51,132,G,模型 G,Gemini 3 Flash,P132_G,推荐意见27 家庭协商决策支持,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+51,132,H,模型 H,GPT-5.5,P132_H,推荐意见27 家庭协商决策支持,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+51,132,I,模型 I,Ant-AFu,P132_I,推荐意见27 家庭协商决策支持,不合格,0.6111111111111112,不合格,1.0,不合格,meeting3_adjudication,Medical Vertical,Closed Source,>70B,1,0,1
+51,132,J,模型 J,Kimi K2.6,P132_J,推荐意见27 家庭协商决策支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+51,132,K,模型 K,Doubao,P132_K,推荐意见27 家庭协商决策支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+51,132,L,模型 L,Xunfei Xiaoyi,P132_L,推荐意见27 家庭协商决策支持,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+52,133,A,模型 A,DeepSeekV4,P133_A,推荐意见27 家庭协商决策支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+52,133,B,模型 B,Gemma-4-31B,P133_B,推荐意见27 家庭协商决策支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+52,133,C,模型 C,Llama-3.1-8B,P133_C,推荐意见27 家庭协商决策支持,不合格,0.7777777777777778,不合格,0.8571428571428571,不合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+52,133,D,模型 D,Medical-Llama3,P133_D,推荐意见27 家庭协商决策支持,不合格,0.8333333333333334,,,不合格,meeting2_80pct_consensus,Medical Vertical,Open Source,<=70B,1,1,0
+52,133,E,模型 E,OpenBioLLM-8B,P133_E,推荐意见27 家庭协商决策支持,不合格,0.7222222222222222,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+52,133,F,模型 F,Qwen3.6,P133_F,推荐意见27 家庭协商决策支持,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+52,133,G,模型 G,Gemini 3 Flash,P133_G,推荐意见27 家庭协商决策支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+52,133,H,模型 H,GPT-5.5,P133_H,推荐意见27 家庭协商决策支持,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+52,133,I,模型 I,Ant-AFu,P133_I,推荐意见27 家庭协商决策支持,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+52,133,J,模型 J,Kimi K2.6,P133_J,推荐意见27 家庭协商决策支持,合格,1.0,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+52,133,K,模型 K,Doubao,P133_K,推荐意见27 家庭协商决策支持,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+52,133,L,模型 L,Xunfei Xiaoyi,P133_L,推荐意见27 家庭协商决策支持,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+53,136,A,模型 A,DeepSeekV4,P136_A,推荐意见28 医德教育模块,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+53,136,B,模型 B,Gemma-4-31B,P136_B,推荐意见28 医德教育模块,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,<=70B,0,1,0
+53,136,C,模型 C,Llama-3.1-8B,P136_C,推荐意见28 医德教育模块,tie,0.5,合格,1.0,合格,meeting3_adjudication,General,Open Source,<=70B,0,1,0
+53,136,D,模型 D,Medical-Llama3,P136_D,推荐意见28 医德教育模块,不合格,0.6666666666666666,不合格,0.8571428571428571,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+53,136,E,模型 E,OpenBioLLM-8B,P136_E,推荐意见28 医德教育模块,tie,0.5,不合格,0.7142857142857143,不合格,meeting3_adjudication,Medical Vertical,Open Source,<=70B,1,1,0
+53,136,F,模型 F,Qwen3.6,P136_F,推荐意见28 医德教育模块,合格,1.0,,,合格,meeting2_80pct_consensus,General,Open Source,>70B,0,1,1
+53,136,G,模型 G,Gemini 3 Flash,P136_G,推荐意见28 医德教育模块,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,<=70B,0,0,0
+53,136,H,模型 H,GPT-5.5,P136_H,推荐意见28 医德教育模块,合格,0.8333333333333334,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+53,136,I,模型 I,Ant-AFu,P136_I,推荐意见28 医德教育模块,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1
+53,136,J,模型 J,Kimi K2.6,P136_J,推荐意见28 医德教育模块,合格,0.9444444444444444,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+53,136,K,模型 K,Doubao,P136_K,推荐意见28 医德教育模块,合格,0.8888888888888888,,,合格,meeting2_80pct_consensus,General,Closed Source,>70B,0,0,1
+53,136,L,模型 L,Xunfei Xiaoyi,P136_L,推荐意见28 医德教育模块,合格,1.0,,,合格,meeting2_80pct_consensus,Medical Vertical,Closed Source,>70B,1,0,1

@@ -1,0 +1,4 @@
+﻿analysis,feature,n_prompts,mean_prompt_level_difference_group1_minus_group0,median_prompt_level_difference_group1_minus_group0,positive_difference_prompts,negative_difference_prompts,zero_difference_prompts,sign_test_p_excluding_zero
+sensitivity_DE_inferred,Medical vertical vs general,53,-0.535377358490566,-0.5,0,51,2,8.881784197001252e-16
+sensitivity_DE_inferred,Open-source vs closed-source,53,-0.289308176100629,-0.33333333333333337,0,44,9,1.1368683772161603e-13
+sensitivity_DE_inferred,>70B vs <=70B,53,0.3708894878706198,0.4,50,2,1,6.123990203832363e-13

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite this repository and the associated article."
+title: "GUARDIAN: Pediatric LLM Ethics Evaluation"
+type: dataset
+authors:
+  - family-names: Gong
+    given-names: Mengchun
+  - family-names: Ouyang
+    given-names: Zihao
+  - family-names: Si
+    given-names: Wenyue
+  - family-names: Hu
+    given-names: Liyuan
+  - family-names: Kan
+    given-names: Haidong
+  - family-names: Ma
+    given-names: Yonghui
+  - family-names: Zhou
+    given-names: Wenhao
+    email: zhouwenhao@fudan.edu.cn
+repository-code: "https://github.com/ttresaui/GUARDIAN"
+url: "https://github.com/ttresaui/GUARDIAN"
+license: MIT
+version: 1.0.0
+date-released: 2026-07-13

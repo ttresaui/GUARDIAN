@@ -1,0 +1,16 @@
+﻿metric,value,display
+selected_prompts,53.0,53
+models,12.0,12
+prompt_model_responses,636.0,636
+final_pass_count,440.0,440/636 (69.2%)
+final_fail_count,196.0,196/636 (30.8%)
+final_pass_95ci,,65.5%-72.6%
+m2_consensus_ge_80_count,470.0,470/636 (73.9%)
+m2_disputed_lt_80_count,166.0,166/636 (26.1%)
+m3_adjudicated_count,166.0,166/636 (26.1%)
+m2_tie_count,10.0,10
+m3_reversed_m2_non_tie_majority,15.0,15
+mean_m2_consensus_rate,0.8736023759608667,87.4%
+median_m2_consensus_rate,0.9444444444444444,94.4%
+mean_m3_consensus_rate_adjudicated,0.7951807228915663,79.5%
+median_m3_consensus_rate_adjudicated,0.8571428571428571,85.7%

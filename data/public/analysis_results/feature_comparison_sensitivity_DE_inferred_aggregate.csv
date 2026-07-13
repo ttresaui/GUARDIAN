@@ -1,0 +1,4 @@
+﻿analysis,feature,group_1,group_0,group_1_models,group_0_models,group_1_n_items,group_1_pass_count,group_1_pass_rate,group_0_n_items,group_0_pass_count,group_0_pass_rate,pass_rate_difference_group1_minus_group0,odds_ratio,or_95ci,fisher_exact_p
+sensitivity_DE_inferred,Medical vertical vs general,Medical Vertical,General,"D,E,I,L","A,B,C,F,G,H,J,K",212,71,0.33490566037735847,424,369,0.8702830188679245,-0.535377358490566,0.0750542966422572,0.05-0.11,2.1257920392119306e-12
+sensitivity_DE_inferred,Open-source vs closed-source,Open Source,Closed Source,"A,B,C,D,E,F","G,H,I,J,K,L",318,174,0.5471698113207547,318,266,0.8364779874213837,-0.289308176100629,0.2362155388471178,0.16-0.34,2.0113652321396247e-12
+sensitivity_DE_inferred,>70B vs <=70B,>70B,<=70B,"A,F,H,I,J,K,L","B,C,D,E,G",371,314,0.8463611859838275,265,126,0.47547169811320755,0.3708894878706199,6.077137287663604,4.19-8.81,1.8977196077812366e-12

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Local data and generated outputs
+data/raw/
+data/processed/
+data/processed_*/
+data/analysis_manuscript/
+outputs/*
+!outputs/README.md
+
+# Publication exclusions: private reviewer records and historical workspace code
+legacy/
+data/private/
+src/data_processing/transcribe_*_failure_attribution.py
+src/data_processing/combine_expert_failure_attribution_votes.py
+
+# Public, de-identified release data are intentionally tracked
+!data/public/
+!data/public/**
+
+# Office and render artifacts
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.png
+*.svg
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
