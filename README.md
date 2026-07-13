@@ -9,7 +9,7 @@ publication dataset, analysis code, and manuscript-facing result tables. It is
 intended to give editors, reviewers, and researchers a stable, citable record of
 the computational work.
 
-**Authors:** Mengchun Gong, Zihao Ouyang, Wenyue Si, Liyuan Hu, Haidong,
+**Authors:** Mengchun Gong, Zihao Ouyang, Wenyue Si, Liyuan Hu, Haidong Kan,
 Yonghui Ma, and Wenhao Zhou (corresponding author:
 zhouwenhao@fudan.edu.cn).
 
